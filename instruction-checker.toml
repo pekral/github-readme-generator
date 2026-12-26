@@ -1,0 +1,2 @@
+project_doc_fallback_filenames = ["SKILL.md"]
+exclude = [".claude/worktrees", ".agents/skills", ".claude/skills", "tests/evals/results"]

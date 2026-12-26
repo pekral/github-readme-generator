@@ -25,6 +25,18 @@ copyright notice to travel with every copy — so when one changes, change both.
 
 ## Verifying
 
+Run `composer build` for the instruction check and both Node.js suites below.
+Use `composer check:instructions` for just the check. On macOS and Linux
+(x86-64 or ARM64), the first run downloads the pinned
+[AI Instruction Checker](https://github.com/agentic-vibes/ai-instruction-checker)
+release with curl. Every run verifies its SHA-256 with shasum. No Composer
+dependencies are required.
+
+The instruction workflow runs the same check and fails on warnings or errors.
+We use the Codex fallback filename setting to scan the canonical `SKILL.md`
+as an instruction document. This models a check from the skill directory.
+The plugin validation and discovery commands below still cover packaging.
+
 ```text
 claude plugin validate .
 npx skills add . --list
