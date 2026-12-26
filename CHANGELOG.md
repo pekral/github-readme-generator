@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Added
+
+- `composer build` runs AI Instruction Checker and both Node.js test suites.
+  A separate GitHub Actions workflow checks instructions on pull requests and
+  pushes to `master`.
+
 ### Changed
 
 - Update mode brings an existing README to the README standard — header shape,

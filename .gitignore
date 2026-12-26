@@ -8,3 +8,5 @@
 # Benchmark workspaces: throwaway fixture copies with an installed skill. The
 # generated README, its meta.json and its findings.json are committed instead.
 tests/evals/results/*/*/*/*/workspace/
+
+/vendor/

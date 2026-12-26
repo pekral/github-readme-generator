@@ -1,0 +1,14 @@
+{
+    "name": "pekral/github-readme-generator",
+    "description": "Development checks for the GitHub README generator skill",
+    "type": "project",
+    "license": "MIT",
+    "scripts": {
+        "check:instructions": "sh scripts/check-instructions.sh",
+        "build": [
+            "@check:instructions",
+            "node --test tests/repository.test.mjs",
+            "node --test tests/evals/*.test.mjs"
+        ]
+    }
+}

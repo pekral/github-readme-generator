@@ -1,0 +1,19 @@
+name: AI Instruction Checker
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  instructions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: composer validate --strict
+      - run: composer check:instructions -- --format github
